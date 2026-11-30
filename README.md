@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/KelvCodMarketGH/main//banner." alMkwidth=
+<img src="https://raw.githubusercontent.com/KelvCodMarketGH/main//banner." alMkwid
 
 # NFTMarket GH
 
