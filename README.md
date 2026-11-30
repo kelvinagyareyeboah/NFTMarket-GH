@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubuserco
+<img src="https://raw.githubuserc
 # NFTMarket GH
 
 **Mint, showcase, and trade African art on the blockchain.**
