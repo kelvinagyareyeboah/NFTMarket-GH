@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/KelvCodMarketGH/maianr." a
+<img src="https://raw.githubusercontent.com/KelvCodMarketGH/maia." a
 
 # NFTMarket GH
 
