@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/KelvCodes/NFTMarketGH/main/docs/banner." alFTMarkwidth="100%" /
+<img src="https://raw.githubusercontent.com/KelvCodMarketGH/main/docs/banner." alFTMarkwidth="100%" /
 
 # NFTMarket GH
 
